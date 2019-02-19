@@ -3,6 +3,8 @@ Any kind of UX herits of an UXControl.
 To create an UX, just write this code
 
 
+
+[code]
 UXFramework.UXCell cellItem = 
     UXFramework.UXCell.CreateUXCell("cell." + index.ToString(), () => {
        return new Dictionary<string, dynamic>() {
