@@ -3,12 +3,12 @@ Any kind of UX herits of an UXControl.
 To create an UX, just write this code
 
 
-(({UXFramework.UXCell cellItem = UXFramework.UXCell.CreateUXCell("cell." + index.ToString(), () => {}))
-    (({return new Dictionary<string, dynamic>() {}))
-        (({{ "Border", "2px solid Blue" },}))
-        (({{ "children", Marshalling.MarshallingList.CreateMarshalling("children", () => {}))
-            (({return new List<UXFramework.IUXObject>() { textItem };}))
-        (({}) },}))
-    (({};}))
-(({});}))
+UXFramework.UXCell cellItem = UXFramework.UXCell.CreateUXCell("cell." + index.ToString(), () => {
+    return new Dictionary<string, dynamic>() {
+        { "Border", "2px solid Blue" },
+        { "children", Marshalling.MarshallingList.CreateMarshalling("children", () => {
+            return new List<UXFramework.IUXObject>() { textItem };
+        }) },
+    };
+});
 
