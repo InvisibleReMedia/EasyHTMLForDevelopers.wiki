@@ -1,8 +1,9 @@
 # UXFramework help
 This is a list of properties available in framework classes
 
-p means a value else is Marshalling Property
-! means mandatory else optional
+the p means a value else is Marshalling Property
+
+the ! means mandatory else optional
 
 * UXWindow
 * * FileName
