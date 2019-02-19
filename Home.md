@@ -3,7 +3,7 @@ This is a list of properties available in framework classes
 
 the p means a value else it is a Marshalling property.
 
-Marshalling is a class that implements a JSON object form. To see the content, call ToString()
+Marshalling is a class that implements a JSON-like object form. To see the content, call ToString()
 
 the ! means mandatory else optional
 
