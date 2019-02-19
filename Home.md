@@ -19,11 +19,12 @@ UXControl is the base class of all UX classes
 
 * UXRow
 * * ColumCount !
-* * Id ! if clickable
+* * Id ! if is clickable
 * * IsSelectable
 * * IsClickable
 * * BackgroundSelectable ! if IsSelectable
 * * BackgroundClickable ! if IsClickable
+* * SetUpdate(
 
 * UXReadOnlyText
 * * Text !
