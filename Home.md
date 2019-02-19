@@ -37,7 +37,7 @@ UXTable contains UXRow as children
 UXRow contains UXCell as children
 
 * UXCell
-* * nothing
+UXCell has nothing kind of specific
 
 * UXReadOnlyText
 * * Text !
@@ -52,4 +52,5 @@ UXRow contains UXCell as children
 * * IsRoot
 * * Nodes
 
+UXTree is UXTable. First row is any, next rows are an UXTree
 
