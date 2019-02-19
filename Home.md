@@ -24,7 +24,7 @@ UXControl is the base class of all UX classes
 * * IsClickable
 * * BackgroundSelectable ! if IsSelectable
 * * BackgroundClickable ! if IsClickable
-* * SetUpdate(
+* * SetUpdate(function) raise when clicked
 
 * UXReadOnlyText
 * * Text !
