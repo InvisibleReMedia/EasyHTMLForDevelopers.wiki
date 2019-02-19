@@ -6,6 +6,7 @@ the p means a value else is Marshalling Property
 the ! means mandatory else optional
 
 CSS properties are available when needed. WebRenderer.cs is a web implementation page of UXFramework
+
 Events are client-side or server-side.
 
 Any kind of implementations for UXFrameworl can be implemented. Just make a mapping of UX properties and a new implementation.
