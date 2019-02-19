@@ -5,6 +5,11 @@ the p means a value else is Marshalling Property
 
 the ! means mandatory else optional
 
+* UXControl
+* * Children
+
+UXControl is the base class of all UX classes
+
 * UXWindow
 * * FileName
 
@@ -29,6 +34,8 @@ the ! means mandatory else optional
 * * ImageWidth
 * * ImageHeight
 
-
+* UXTree
+* * IsRoot
+* * Nodes
 
 
