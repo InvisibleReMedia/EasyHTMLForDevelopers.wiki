@@ -5,6 +5,11 @@ the p means a value else is Marshalling Property
 
 the ! means mandatory else optional
 
+CSS properties are available when needed. WebRenderer.cs is a web implementation page of UXFramework
+Events are client-side or server-side.
+
+Any kind of implementations for UXFrameworl can be implemented. Just make a mapping of UX properties and a new implementation.
+
 * UXControl
 * * Children
 
@@ -17,6 +22,8 @@ UXControl is the base class of all UX classes
 * * ColumnCount !
 * * LineCount !
 
+UXTable contains UXRow as children
+
 * UXRow
 * * ColumCount !
 * * Id ! if is clickable
@@ -25,6 +32,11 @@ UXControl is the base class of all UX classes
 * * BackgroundSelectable ! if IsSelectable
 * * BackgroundClickable ! if IsClickable
 * * SetUpdate(function) raise when clicked
+
+UXRow contains UXCell as children
+
+* UXCell
+* * nothing
 
 * UXReadOnlyText
 * * Text !
