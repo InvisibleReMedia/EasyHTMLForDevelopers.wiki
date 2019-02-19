@@ -1,7 +1,9 @@
 # UXFramework help
 This is a list of properties available in framework classes
 
-the p means a value else is Marshalling Property
+the p means a value else it is a Marshalling property.
+
+Marshalling is a class that implements a JSON object form. To see the content, call ToString()
 
 the ! means mandatory else optional
 
@@ -9,7 +11,7 @@ CSS properties are available when needed. WebRenderer.cs is a web implementation
 
 Events are client-side or server-side.
 
-Any kind of implementations for UXFrameworl can be implemented. Just make a mapping of UX properties and a new implementation.
+Any kind of implementations for UXFramework can be implemented. Just make a mapping of UX properties and a new implementation.
 
 * UXControl
 * * Children
