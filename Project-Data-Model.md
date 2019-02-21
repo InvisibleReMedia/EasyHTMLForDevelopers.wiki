@@ -32,7 +32,7 @@
 * Vertically
 * Objects
 
-## HTMLObjects : MarshallingHash
+## HTMLObject : MarshallingHash
 * HookContainer !
 * Tool or MasterObject
 
