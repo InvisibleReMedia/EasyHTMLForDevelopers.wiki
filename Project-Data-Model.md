@@ -5,7 +5,7 @@
 ## Project
 
 * name
-* FileName
+* FileName !
 * MasterPages
 * MasterObjects
 * Tools
@@ -13,10 +13,28 @@
 * Files
 * Pages
 
-## MasterPage
+## File : MarshallingHash
+* Path !
+* FileName !
+* Extension (html) !
 
-* name
-* Areas
-* Objects
-* ColumnCount!
+## Tool : File
+* HTML
+* CSS
+* Javascript
+* JavascriptOnLoad
+
+## MasterObject : Tool
+* Container !
+* ColumnCount !
 * LineCount !
+* Horizontally
+* Vertically
+* Objects
+
+## HTMLObjects : MarshallingHash
+* HookContainer !
+* Tool or MasterObject
+
+## MasterPage : MasterObject
+* Meta
