@@ -16,4 +16,4 @@ These classes creates object as such a tree of datas.
 
 These datas are transported into an another object at any time.
 
-Copy, Mapping, Conversion are functions that move the data model into an another data model (but similar)
+Copy, Mapping, Conversion and Extract are functions that move the data model into an another data model (but similar)
