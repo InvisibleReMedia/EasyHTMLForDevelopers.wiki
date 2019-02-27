@@ -34,7 +34,7 @@ A project contains others chunks
 * Files
 * Folders
 
-As you are terminated with the construction, generate your entire as a production result in a specific folder.
+As you are terminated with the construction, generate the entire web site as a production result in a specific folder.
 
 **The site is doing the same result with a static HTML content page.**
 
