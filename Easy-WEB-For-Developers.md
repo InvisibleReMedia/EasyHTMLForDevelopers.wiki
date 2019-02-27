@@ -4,9 +4,11 @@ This application helps to draw HTML table and div with a graphical interface. Yo
 
 To draw your web site, the application gives an another help with the creation of your tools (with your own HTML,CSS and Javascript code).
 
-As you are creating your tools, you can select one by a click in your desired area (into a table or a div). This is done automatically when you are clicking into the area and then, select what tool you want insert into.
+Application shows your HTML page into a web browser control. So, you are seeing exactly what you will obtain into the browser.
 
-So, the application contains these classes 
+As you are creating your tools, you can select your desired area (into a table or a div) in the web browser by a click. This is done automatically when you are clicking into the area and then, select what tool you want insert into.
+
+To work, the application contains these classes 
 
 * Project
 * MasterPage
