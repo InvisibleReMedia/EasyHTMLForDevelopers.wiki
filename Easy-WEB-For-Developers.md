@@ -1,0 +1,41 @@
+# Application
+
+This application helps to draw table and div with a graphical interface. You draw and size yourself your columns and lines and then, application will draw for you tables and div by an entire automatic generation HTML page.
+
+To draw your web site, the application gives an another help with the creation of your tools (with your own HTML,CSS and Javascript code).
+
+As you are creating your tools, you can select one by a click in your desired area (into a table or a div). This is done automatically when you are clicking into the area and then, select what tool you want insert into.
+
+So, the application contains these classes 
+
+* Project
+* MasterPage
+* Page
+* MasterObject
+* HTMLTool
+* HTMLObject
+* HorizontalZone
+* VerticalZone
+
+A project contains list of 
+
+* MasterPage
+* Page
+* MasterObject
+* HTMLTool
+
+A project contains others chunks
+
+* Javascript URLs
+* CSS Urls
+* Configuration
+* Files
+* Folders
+
+As you are terminated with the construction, generate it as a production result in a specific folder.
+
+
+## Sculptures
+
+Sculpture is an another way to design your table and your div. You are creating boxes and your give to it a place by moving boxes around the page. As a result, you can obtain a tool or a master object.
+
