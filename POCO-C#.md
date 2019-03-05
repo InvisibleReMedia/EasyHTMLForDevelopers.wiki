@@ -2,7 +2,7 @@ PersistentDataObject class is a hash object or a POCO object that you can serial
 
 An important interest of this class is that you can manage upgrade versions of the POCO object, but the loading of old files will not fail.
 
-To do so, this class implements a function get("name", initialValue) that always gets a value and if the value is not exist, the value is created and returned with its initial value.
+To do so, this class implements a function get("name", initialValue) that always gets a value and if the value is not exist, the value is created and returned with its initial value. The data type of a value is _dynamic_.
 
 Similarly, a function set("name", value) creates or modifies the value.
 
