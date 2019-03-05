@@ -1,4 +1,4 @@
-PersistentDataObject class is a hash object or a POCO object that you can serialize to a file and deserialize from a file.
+PersistentDataObject class is a hash object or a POCO object that you can serialize to a file or else deserialize from a file.
 
 An important interest of this class is that you can manage upgrade versions of the POCO object, but the loading of old files will not fail.
 
