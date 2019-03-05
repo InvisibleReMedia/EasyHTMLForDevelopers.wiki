@@ -6,7 +6,7 @@ To do so, this class implements a function get("name", initialValue) that always
 
 Similarly, a function set("name", value) creates or modifies the value.
 
-All objects in this project herits of this class. As, a C# property, its implementation can be
+All new classes in this project are a subclass of PersistentDataObject. For a C# property, its implementation can be
 
 
 `int PropertyName {`
