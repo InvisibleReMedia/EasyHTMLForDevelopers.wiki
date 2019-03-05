@@ -9,7 +9,7 @@ Similarly, a function set("name", value) creates or modifies the value.
 All objects in this project herits of this class. As, a C# property, its implementation can be
 
 
-`type PropertyName {`
+`int PropertyName {`
    `get { return get("myPropertyName", 0); }`
    `set { set("myPropertyName", value); }`
 `}`
